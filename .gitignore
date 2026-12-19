@@ -1,0 +1,18 @@
+# Deny by default at every depth. Admit only reviewed paths.
+*
+!/.gitignore
+!/README.md
+!/review.ipynb
+!/run.py
+!/check_package.py
+!/auditkit/
+!/auditkit/__init__.py
+!/auditkit/analysis.py
+!/auditkit/scan.py
+!/auditkit/structures.py
+!/auditkit/validation.py
+!/tests/
+!/tests/__init__.py
+!/tests/fixtures.py
+!/tests/test_audit.py
+!/tests/test_package.py
